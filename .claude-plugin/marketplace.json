@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "groot",
+  "description": "Groot mode for Claude Code — Claude speaks as Groot with a clear translation, plus spinner words, a statusline badge, and a Groot-green prompt border.",
+  "owner": {
+    "name": "makl"
+  },
+  "plugins": [
+    {
+      "name": "groot",
+      "description": "Become Groot. Four moods, each with spinner words, a statusline badge, and a Groot-green prompt border.",
+      "source": "./",
+      "category": "fun"
+    }
+  ]
+}

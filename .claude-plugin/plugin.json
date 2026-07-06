@@ -1,0 +1,33 @@
+{
+  "name": "groot",
+  "description": "Groot mode for Claude Code. Claude speaks as Groot — 'I am Groot.' then a clear translation with full technical detail. Four moods (Groot, Baby, Teen, We Are Groot), each with spinner words, a statusline badge, and a Groot-green prompt border. Toggle with /groot.",
+  "author": {
+    "name": "makl"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/groot-activate.js\"",
+            "timeout": 5,
+            "statusMessage": "Loading Groot mode..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/groot-tracker.js\"",
+            "timeout": 5,
+            "statusMessage": "Tracking Groot mode..."
+          }
+        ]
+      }
+    ]
+  }
+}
